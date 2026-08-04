@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot name="tuna_fish_can">
+  <link name="tuna_fish_can">
+    <visual>
+      <origin xyz="0.0 -0.015 0.0" rpy="-1.5708 0 3.1416"/>
+      <geometry>
+        <mesh filename="textured.obj" scale="2.5 2.5 1.9"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0.0 -0.015 0.0" rpy="-1.5708 0 3.1416"/>
+      <geometry>
+        <mesh filename="textured.obj" scale="2.5 2.5 1.9"/>
+      </geometry>
+    </collision>
+    <inertial>
+      <mass value="0.4"/>
+      <inertia ixx="0.0001" ixy="0.0" ixz="0.0" iyy="0.0001" iyz="0.0" izz="0.0001"/>
+    </inertial>
+  </link>
+</robot>

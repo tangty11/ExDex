@@ -1,0 +1,14 @@
+<?xml version="1.0" ?>
+<robot name="workspace" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <link name="workspace">
+    <visual>
+      <origin rpy="0 0 0" xyz="0 0 0"/>
+      <geometry>
+          <mesh filename="030.STL" scale="0.001 0.001 0.001"/>
+      </geometry>
+      <material name="Grey">
+        <color rgba="0.65 0.65 0.65 1"/>
+      </material>
+    </visual>
+  </link>
+</robot>
