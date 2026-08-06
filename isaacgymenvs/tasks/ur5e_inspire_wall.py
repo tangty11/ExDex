@@ -192,6 +192,7 @@ class Ur5eInspireWall(VecTask):
         asset_options.fix_base_link = True
         asset_options.collapse_fixed_joints = True
         asset_options.disable_gravity = True
+        asset_options.use_mesh_materials = False
         asset_options.thickness = 0.001
         asset_options.angular_damping = 0.01
         asset_options.default_dof_drive_mode = gymapi.DOF_MODE_EFFORT
